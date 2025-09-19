@@ -1,0 +1,6 @@
+com/example/wcd/entity/Employee.class
+com/example/wcd/WcdApplication.class
+com/example/wcd/repository/DepartmentRepository.class
+com/example/wcd/controller/EmployeeController.class
+com/example/wcd/entity/Department.class
+com/example/wcd/repository/EmployeeRepository.class
